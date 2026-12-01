@@ -34,7 +34,7 @@ const en = {
     paragraphs: [
       'I am in the 2nd semester of a Computer Science degree at UDF - Centro Universitário, in Brasília, with a hands-on focus on building complete web systems, payment integration and student technical leadership.',
       'My main recent project is Spaceform, an e-commerce platform built for a real woodworking shop. It brings together a landing page, product catalog, admin panel and Stripe checkout to eliminate the manual quoting bottleneck before each sale.',
-      'In the academic community, I served as a Student Builder Campus Leader at AWS Builder Center, leading 22 deliverables in 6 weeks (including talks, activations and technical content) and reaching more than 700 students on campus. Alongside my studies, I work as an Administrative Apprentice at Viação Pioneira, a role that strengthens my cross-team communication, process organization and direct problem-solving with the public.',
+      'In the academic community, I served as an AWS Student Builder Campus Leader at AWS Builder Center, leading 22 deliverables in 6 weeks (including talks, activations and technical content) and reaching more than 700 students on campus. Alongside my studies, I work as an Administrative Apprentice at Viação Pioneira, a role that strengthens my cross-team communication, process organization and direct problem-solving with the public.',
       'I am looking for an internship in Full-Stack (Web) Development to contribute to real team deliveries and grow technically.',
     ],
     highlight: 'I am looking for an internship in Full-Stack (Web) Development',

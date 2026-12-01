@@ -32,7 +32,7 @@ mysql -u root -p portfolio < database/seed.sql
 ```
 
 O `schema.sql` cria o banco `portfolio` com as tabelas `projects` e `messages`.
-O `seed.sql` insere os 3 projetos (Spaceform, AWS Campus Leader e este portfólio).
+O `seed.sql` insere os 3 projetos (Spaceform, AWS Student Builder Campus Leader e este portfólio).
 
 ## 4. Configurar o `.env`
 

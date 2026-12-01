@@ -33,7 +33,7 @@ const pt = {
     paragraphs: [
       'Curso o 2º semestre de Ciência da Computação no UDF - Centro Universitário, em Brasília, com foco prático na construção de sistemas web completos, integração de meios de pagamento e liderança técnica estudantil.',
       'Meu principal projeto recente é o Spaceform, uma plataforma de e-commerce desenvolvida para uma marcenaria real, reunindo landing page, vitrine de produtos, painel administrativo e checkout com Stripe para eliminar o gargalo manual de orçamentos antes da venda.',
-      'Na comunidade acadêmica, atuei como Líder Estudantil Campus Builder no AWS Builder Center, conduzindo 22 entregáveis em 6 semanas (entre palestras, ativações e conteúdos técnicos) e alcançando mais de 700 estudantes no campus. Paralelamente, atuo como Jovem Aprendiz Administrativo na Viação Pioneira, rotina que consolida minha comunicação entre áreas, organização de processos e resolução direta de problemas com o público.',
+      'Na comunidade acadêmica, atuei como Líder Estudantil Campus Builder AWS no AWS Builder Center, conduzindo 22 entregáveis em 6 semanas (entre palestras, ativações e conteúdos técnicos) e alcançando mais de 700 estudantes no campus. Paralelamente, atuo como Jovem Aprendiz Administrativo na Viação Pioneira, rotina que consolida minha comunicação entre áreas, organização de processos e resolução direta de problemas com o público.',
       'Busco oportunidade de estágio em Desenvolvimento Full-Stack (Web) para contribuir com entregas reais em equipe e evoluir tecnicamente.',
     ],
     highlight: 'Busco oportunidade de estágio em Desenvolvimento Full-Stack (Web)',
@@ -90,7 +90,7 @@ const pt = {
       },
       {
         date: 'out/2026 a nov/2026',
-        title: 'AWS Student Builder Campus Leader',
+        title: 'Líder Estudantil Campus Builder AWS',
         place: 'AWS Builder Center',
         desc: 'Liderança estudantil do programa no campus: 22 entregáveis e mais de 700 alunos alcançados.',
       },

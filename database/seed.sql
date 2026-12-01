@@ -57,16 +57,17 @@ INSERT INTO projects (slug, title, status, display_url, demo_url, repo_url, stac
   ),
   JSON_OBJECT(
     'pt', JSON_OBJECT(
-      'summary',  'Liderei por 6 semanas o programa AWS Student Builder no meu campus, aproximando os estudantes da comunidade AWS Builder Center.',
+      'title',    'Líder Estudantil Campus Builder AWS',
+      'summary',  'Atuei por 6 semanas como Líder Estudantil Campus Builder AWS no meu campus, aproximando os estudantes da comunidade AWS Builder Center.',
       'problem',  'Conectar estudantes de tecnologia, da primeira graduação à pós-graduação, com a comunidade e os recursos da AWS.',
-      'role',     'Líder estudantil: planejei e executei a comunicação, as ativações e as palestras do programa.',
+      'role',     'Líder Estudantil Campus Builder AWS: planejei e executei a comunicação, as ativações e as palestras do programa.',
       'solution', '22 entregáveis em 6 semanas: 12 posts, 4 ativações, 2 palestras e 4 anúncios em sala de aula.',
       'result',   'Mais de 700 alunos de tecnologia mobilizados no campus.'
     ),
     'en', JSON_OBJECT(
-      'summary',  'For 6 weeks I led the AWS Student Builder program on my campus, bringing students closer to the AWS Builder Center community.',
+      'summary',  'For 6 weeks I served as an AWS Student Builder Campus Leader on my campus, bringing students closer to the AWS Builder Center community.',
       'problem',  'Connect tech students, from first-year undergrads to graduate students, with the AWS community and its resources.',
-      'role',     'Student leader: I planned and ran the program communication, activations and talks.',
+      'role',     'AWS Student Builder Campus Leader: I planned and ran the program communication, activations and talks.',
       'solution', '22 deliverables in 6 weeks: 12 posts, 4 activations, 2 talks and 4 classroom announcements.',
       'result',   'More than 700 tech students engaged on campus.'
     )
