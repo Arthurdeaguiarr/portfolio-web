@@ -23,6 +23,16 @@ const LINKS = [
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
+// Sem a chave do Web3Forms, o site estático não tem como enviar sozinho:
+// abre o app de e-mail da pessoa com a mensagem pronta.
+const USE_MAILTO = IS_STATIC && !WEB3FORMS_KEY;
+
+function openMailto(values, subject) {
+  const name = values.name.trim();
+  const body = `${values.message.trim()}\n\n${name}\n${values.email.trim()}`.replace(/\r?\n/g, '\r\n');
+  window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 // Envia a mensagem: pela API Express ou, no GitHub Pages, pelo Web3Forms.
 // Devolve sempre algo com { ok, status } para o formulário tratar igual.
 async function sendMessage(values) {
@@ -33,7 +43,6 @@ async function sendMessage(values) {
       body: JSON.stringify(values),
     });
   }
-  if (!WEB3FORMS_KEY) throw new Error('WEB3FORMS_KEY não configurada');
   // Honeypot: robô preencheu o campo escondido, finge sucesso sem enviar
   if (values.website) return { ok: true, status: 200 };
   const res = await fetch('https://api.web3forms.com/submit', {
@@ -68,7 +77,7 @@ export default function Contact() {
 
   const [values, setValues] = useState({ name: '', email: '', message: '', website: '' });
   const [errors, setErrors] = useState({});
-  const [status, setStatus] = useState('idle'); // idle | sending | success | error | rate
+  const [status, setStatus] = useState('idle'); // idle | sending | success | mailto | error | rate
   const fieldRefs = { name: useRef(null), email: useRef(null), message: useRef(null) };
 
   const onChange = (e) => {
@@ -94,6 +103,13 @@ export default function Contact() {
     const firstError = Object.keys(next).find((k) => next[k]);
     if (firstError) {
       fieldRefs[firstError].current?.focus();
+      return;
+    }
+
+    if (USE_MAILTO) {
+      // Mantém o que a pessoa digitou, caso o app de e-mail não abra
+      if (!values.website) openMailto(values, `${c.mailSubject}: ${values.name.trim().slice(0, 80)}`);
+      setStatus('mailto');
       return;
     }
 
@@ -221,6 +237,12 @@ export default function Contact() {
               <p className="notice notice--success">
                 <CheckCircle size={20} weight="fill" aria-hidden="true" />
                 {c.success}
+              </p>
+            )}
+            {status === 'mailto' && (
+              <p className="notice notice--success">
+                <EnvelopeSimple size={20} weight="fill" aria-hidden="true" />
+                {c.mailto}
               </p>
             )}
             {(status === 'error' || status === 'rate') && (

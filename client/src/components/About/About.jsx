@@ -3,7 +3,7 @@ import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import { useReveal } from '../../hooks/useReveal.js';
 import './About.css';
 
-// Destaca a frase-chave dentro do parágrafo
+// Destaca a frase-chave dentro do parágrafo em que ela aparece
 function withHighlight(text, highlight) {
   const index = text.indexOf(highlight);
   if (index === -1) return text;
@@ -29,9 +29,11 @@ export default function About() {
             {a.title}
             <span className="dot">.</span>
           </h2>
-          <p className="about__text reveal" style={{ '--i': 1 }}>
-            {withHighlight(a.text, a.highlight)}
-          </p>
+          <div className="about__text reveal" style={{ '--i': 1 }}>
+            {a.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{withHighlight(paragraph, a.highlight)}</p>
+            ))}
+          </div>
         </div>
 
         <aside className="about__side">

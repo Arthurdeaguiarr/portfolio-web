@@ -7,6 +7,8 @@ export const IS_STATIC = import.meta.env.VITE_STATIC === 'true';
 
 // Chave de acesso do Web3Forms (https://web3forms.com). Ela é pública por
 // design: só serve para enviar mensagens ao e-mail cadastrado nela.
+// Enquanto estiver vazia, o formulário abre o app de e-mail da pessoa com a
+// mensagem pronta. Com a chave, ele passa a enviar direto pelo site.
 export const WEB3FORMS_KEY = '';
 
 // Caminhos de /public respeitando a pasta do site (ex.: /portfolio-web/ no Pages).

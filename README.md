@@ -69,7 +69,7 @@ O Express passa a servir o site compilado (`client/dist`) e a API na mesma porta
 O site está em https://arthurdeaguiarr.github.io/portfolio-web/ e é publicado sozinho a cada push na `main` (`.github/workflows/deploy.yml`).
 
 - O Pages só hospeda arquivos estáticos, então lá o site não usa o Express nem o MySQL: os projetos vêm de `client/src/data/projects.js` e o formulário envia pelo **Web3Forms** direto para o seu e-mail.
-- A chave do Web3Forms fica em `WEB3FORMS_KEY`, em `client/src/config.js` (ela é pública por design).
+- A chave do Web3Forms fica em `WEB3FORMS_KEY`, em `client/src/config.js` (ela é pública por design). Sem a chave, o formulário abre o app de e-mail da pessoa com a mensagem pronta.
 - Para testar o build do Pages localmente: `cd client && npm run build:pages && npx vite preview --base=/portfolio-web/`.
 - Se o nome do repositório mudar, troque `/portfolio-web/` no script `build:pages` de `client/package.json`.
 
@@ -92,7 +92,7 @@ O site está em https://arthurdeaguiarr.github.io/portfolio-web/ e é publicado 
 | Fotos dos eventos | `client/public/images/events/` | Já adicionadas. A lista fica em `eventsList` em `client/src/i18n/pt.js` e `en.js` |
 | Notebook da seção Stacks | `client/public/images/setup-macbook.png` | Recorte gerado por `.tools/shots/macbook.mjs` a partir de `.tools/shots/macbook-foto.png`, com o print `portfolio-1.jpg` na tela. Rode de novo se mudar o hero |
 | CV em PDF | `client/public/cv-arthur.pdf` | Depois descomente o botão "Baixar CV" em `client/src/components/Contact/Contact.jsx` |
-| Imagem de compartilhamento | `client/public/images/og.jpg` (1200x630) | Adicione a tag `og:image` no `client/index.html` |
+| Imagem de compartilhamento | `client/public/images/og.jpg` (1200x630) | Já adicionada. As tags `og:image` e `og:url` ficam em `client/index.html` e usam o endereço completo do site |
 
 ## Adicionar um novo projeto
 

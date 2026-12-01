@@ -11,9 +11,11 @@
 }
 
 .about__text {
-  max-width: 34em;
-  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
-  line-height: 1.5;
+  display: grid;
+  gap: 1.1em;
+  max-width: 40em;
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  line-height: 1.6;
   font-weight: 400;
   letter-spacing: -0.01em;
   color: var(--text-2);
