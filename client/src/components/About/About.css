@@ -19,6 +19,9 @@
   font-weight: 400;
   letter-spacing: -0.01em;
   color: var(--text-2);
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .about__mark {
@@ -34,32 +37,37 @@
 }
 
 .about__stats {
-  display: grid;
-  gap: 24px;
   margin: 0;
+  border-bottom: 1px solid var(--border);
 }
 
+/* Cada dado é uma linha de ficha: descrição à esquerda, valor à direita */
 .about__stat {
-  display: grid;
-  gap: 2px;
-  padding-left: 18px;
-  border-left: 3px solid var(--accent);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
 }
 
 .about__stat dd {
   margin: 0;
 }
 
-.about__value {
-  font-size: clamp(2.5rem, 4.5vw, 3.5rem);
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.04em;
-}
-
 .about__label {
+  order: 1;
   font-size: 0.98rem;
   color: var(--text-2);
+}
+
+.about__value {
+  order: 2;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
 }
 
 .about__location {
@@ -78,17 +86,5 @@
     grid-template-columns: 1fr;
     align-items: start;
   }
-  .about__stats {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-  }
-  .about__stat {
-    padding-left: 12px;
-  }
 }
 
-@media (max-width: 480px) {
-  .about__stats {
-    grid-template-columns: 1fr;
-  }
-}

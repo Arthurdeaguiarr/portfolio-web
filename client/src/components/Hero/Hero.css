@@ -143,6 +143,16 @@
   width: min(100%, 420px);
   animation: hero-photo-in 1.1s var(--ease) 0.15s both;
 }
+/* Crachá 3D (Lanyard): ocupa a altura da seção, pendurado do topo */
+/* A área do canvas é bem mais larga que a coluna da foto, centralizada nela,
+   para o card poder balançar para os lados sem ser cortado */
+.hero__lanyard {
+  width: 190%;
+  margin-inline: -45%;
+  height: clamp(480px, 72vh, 680px);
+  margin-top: -64px;
+}
+
 @keyframes hero-photo-in {
   from {
     opacity: 0;
@@ -225,6 +235,12 @@
   }
   .hero__visual {
     width: min(78%, 340px);
+  }
+  .hero__lanyard {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    height: 520px;
+    margin-top: 0;
   }
   .hero__square--2 {
     display: none;

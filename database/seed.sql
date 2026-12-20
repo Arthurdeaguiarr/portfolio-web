@@ -72,7 +72,7 @@ INSERT INTO projects (slug, title, status, display_url, demo_url, repo_url, stac
       'result',   'More than 700 tech students engaged on campus.'
     )
   ),
-  2
+  3
 ),
 (
   'portfolio',
@@ -84,7 +84,8 @@ INSERT INTO projects (slug, title, status, display_url, demo_url, repo_url, stac
   JSON_ARRAY('React', 'Vite', 'CSS', 'Express', 'MySQL'),
   JSON_ARRAY(
     JSON_OBJECT('src', '/images/projects/portfolio-1.jpg', 'alt', JSON_OBJECT('pt', 'Hero do portfólio com título, foto e degradê laranja', 'en', 'Portfolio hero with title, photo and orange gradient')),
-    JSON_OBJECT('src', '/images/projects/portfolio-2.jpg', 'alt', JSON_OBJECT('pt', 'Seção de tecnologias com cards de logos inclinados', 'en', 'Technologies section with tilted logo cards'))
+    JSON_OBJECT('src', '/images/projects/portfolio-2.jpg', 'alt', JSON_OBJECT('pt', 'Seção de tecnologias com cards de logos inclinados', 'en', 'Technologies section with tilted logo cards')),
+    JSON_OBJECT('src', '/images/projects/portfolio-3.jpg', 'alt', JSON_OBJECT('pt', 'Seção de contato com formulário e links de e-mail, LinkedIn e GitHub', 'en', 'Contact section with a form and links to email, LinkedIn and GitHub'))
   ),
   JSON_OBJECT(
     'pt', JSON_OBJECT(
@@ -104,5 +105,5 @@ INSERT INTO projects (slug, title, status, display_url, demo_url, repo_url, stac
       'result',   'Live on GitHub Pages as a static site, published automatically with every update pushed to GitHub.'
     )
   ),
-  3
+  2
 );

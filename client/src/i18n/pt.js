@@ -31,12 +31,12 @@ const pt = {
   about: {
     title: 'Sobre mim',
     paragraphs: [
-      'Curso o 2º semestre de Ciência da Computação no UDF - Centro Universitário, em Brasília, com foco prático na construção de sistemas web completos, integração de meios de pagamento e liderança técnica estudantil.',
-      'Meu principal projeto recente é o Spaceform, uma plataforma de e-commerce desenvolvida para uma marcenaria real, reunindo landing page, vitrine de produtos, painel administrativo e checkout com Stripe para eliminar o gargalo manual de orçamentos antes da venda.',
-      'Na comunidade acadêmica, atuei como Líder Estudantil Campus Builder AWS no AWS Builder Center, conduzindo 22 entregáveis em 6 semanas (entre palestras, ativações e conteúdos técnicos) e alcançando mais de 700 estudantes no campus. Paralelamente, atuo como Jovem Aprendiz Administrativo na Viação Pioneira, rotina que consolida minha comunicação entre áreas, organização de processos e resolução direta de problemas com o público.',
-      'Busco oportunidade de estágio em Desenvolvimento Full-Stack (Web) para contribuir com entregas reais em equipe e evoluir tecnicamente.',
+      'Estudante de Ciência da Computação no UDF, em Brasília, e desenvolvedor full-stack. Gosto de pegar um problema real e entregar a solução inteira, do banco de dados à tela do usuário.',
+      'Meu projeto principal é o Spaceform: um e-commerce para uma marcenaria de verdade, com vitrine, painel administrativo e checkout com Stripe, criado para acabar com o gargalo dos orçamentos feitos à mão antes de cada venda.',
+      'Fora do código, liderei o programa Campus Builder da AWS no meu campus e sou Jovem Aprendiz na Viação Pioneira. Dois lugares que me ensinaram a comunicar bem, organizar entregas e resolver problemas direto com as pessoas.',
+      'Procuro um estágio em Desenvolvimento Full-Stack (Web) para entregar em equipe e crescer ao lado de quem constrói produtos reais.',
     ],
-    highlight: 'Busco oportunidade de estágio em Desenvolvimento Full-Stack (Web)',
+    highlight: 'estágio em Desenvolvimento Full-Stack (Web)',
     stats: [
       { value: '700+', label: 'alunos alcançados' },
       { value: '22', label: 'entregáveis no programa AWS' },

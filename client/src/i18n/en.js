@@ -32,12 +32,12 @@ const en = {
   about: {
     title: 'About me',
     paragraphs: [
-      'I am in the 2nd semester of a Computer Science degree at UDF - Centro Universitário, in Brasília, with a hands-on focus on building complete web systems, payment integration and student technical leadership.',
-      'My main recent project is Spaceform, an e-commerce platform built for a real woodworking shop. It brings together a landing page, product catalog, admin panel and Stripe checkout to eliminate the manual quoting bottleneck before each sale.',
-      'In the academic community, I served as an AWS Student Builder Campus Leader at AWS Builder Center, leading 22 deliverables in 6 weeks (including talks, activations and technical content) and reaching more than 700 students on campus. Alongside my studies, I work as an Administrative Apprentice at Viação Pioneira, a role that strengthens my cross-team communication, process organization and direct problem-solving with the public.',
-      'I am looking for an internship in Full-Stack (Web) Development to contribute to real team deliveries and grow technically.',
+      'Computer Science student at UDF, in Brasília, and a full-stack developer. I like taking a real problem and delivering the whole solution, from the database to the user\u2019s screen.',
+      'My main project is Spaceform: an e-commerce platform for a real woodworking shop, with a product catalog, admin panel and Stripe checkout, built to end the bottleneck of quotes made by hand before every sale.',
+      'Outside of code, I led the AWS Campus Builder program on my campus and work as an Administrative Apprentice at Viação Pioneira. Both taught me to communicate clearly, organize deliveries and solve problems directly with people.',
+      'I am looking for an internship in Full-Stack (Web) Development to deliver as part of a team and grow alongside people who build real products.',
     ],
-    highlight: 'I am looking for an internship in Full-Stack (Web) Development',
+    highlight: 'internship in Full-Stack (Web) Development',
     stats: [
       { value: '700+', label: 'students reached' },
       { value: '22', label: 'deliverables in the AWS program' },
